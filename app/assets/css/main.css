@@ -1,59 +1,28 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
+@import "./fonts.css";
 
 @theme static {
-  --font-sans: 'Public Sans', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+  --font-display: "Lalezar", "Vazirmatn", sans-serif;
 
-  --color-green-50: #EFFDF5;
-  --color-green-100: #D9FBE8;
-  --color-green-200: #B3F5D1;
-  --color-green-300: #75EDAE;
-  --color-green-400: #00DC82;
-  --color-green-500: #00C16A;
-  --color-green-600: #00A155;
-  --color-green-700: #007F45;
-  --color-green-800: #016538;
-  --color-green-900: #0A5331;
-  --color-green-950: #052E16;
-}
+  --color-mulberry-900: #2b0a1f;
+  --color-mulberry-700: #5a1a3f;
+  --color-mulberry-500: #8e2c63;
+  --color-mulberry-300: #c26a97;
 
-@layer theme {
-  :root,
-  .light {
-    --ui-container: 80rem;
+  --color-leaf-900: #0f2a1a;
+  --color-leaf-700: #1f4d2b;
+  --color-leaf-500: #3e8e41;
+  --color-leaf-300: #8bc17a;
 
-    --ui-text-dimmed: var(--ui-color-neutral-500);
-    --ui-text-muted: var(--ui-color-neutral-600);
-    --ui-text-highlighted: var(--ui-color-neutral-950);
-    --ui-border-muted: color-mix(in oklab, var(--ui-color-neutral-100), var(--ui-color-neutral-200));
+  --color-bark-900: #2a1c12;
+  --color-bark-700: #4b3321;
+  --color-bark-500: #7a5636;
 
-    --code-keyword: #7C3AED;
-    --code-function: #2563EB;
-    --code-attribute: #BE185D;
-    --code-string: var(--ui-color-neutral-700);
-    --code-highlight: color-mix(in oklab, var(--ui-color-neutral-950) 4%, transparent);
-
-    --file-typescript: #2563EB;
-    --file-vue: #15803D;
-  }
-
-  .dark {
-    --ui-bg: var(--ui-color-neutral-950);
-    --ui-bg-muted: color-mix(in oklab, var(--ui-color-neutral-950), var(--ui-color-neutral-900));
-
-    --ui-text-dimmed: color-mix(in oklab, var(--ui-color-neutral-400), var(--ui-color-neutral-500));
-    --ui-text-muted: var(--ui-color-neutral-400);
-    --ui-text-highlighted: var(--ui-color-neutral-50);
-    --ui-border-muted: color-mix(in oklab, var(--ui-color-neutral-900), var(--ui-color-neutral-800));
-
-    --code-keyword: #C4B5FD;
-    --code-function: #93C5FD;
-    --code-attribute: #F9A8D4;
-    --code-string: var(--ui-color-neutral-300);
-    --code-highlight: rgb(255 255 255 / 4%);
-
-    --file-typescript: #60A5FA;
-    --file-vue: #4ADE80;
-  }
+  --color-cream-50: #fbf6ec;
+  --color-cream-100: #f3ead6;
+  --color-sand-300: #e3d2ae;
+  --color-gold-500: #d4a24c;
 }

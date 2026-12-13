@@ -1,0 +1,4 @@
+{
+  "name": "derakht-toot-nuxt",
+  "observability": { "enabled": true }
+}
