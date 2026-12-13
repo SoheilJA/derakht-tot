@@ -19,6 +19,10 @@ export default defineNuxtConfig({
     '/admin/**': { ssr: false, headers: { 'X-Robots-Tag': 'noindex, nofollow' } }
   },
 
+    vite: {
+    optimizeDeps: { exclude: ['@jsquash/webp'] }
+  },
+
   compatibilityDate: '2026-06-30',
 
   nitro: {

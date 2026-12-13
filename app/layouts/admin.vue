@@ -1,15 +1,16 @@
 <script setup lang="ts">
-const { user, clear } = useUserSession()
+const { user, clear } = useUserSession();
 
 const links = [
-  { label: 'داشبورد', to: '/admin', icon: 'i-lucide-layout-dashboard' },
-  { label: 'ادمین‌ها', to: '/admin/admins', icon: 'i-lucide-users' }
-]
+  { label: "داشبورد", to: "/admin", icon: "i-lucide-layout-dashboard" },
+  { label: "ادمین‌ها", to: "/admin/admins", icon: "i-lucide-users" },
+  { label: "تصاویر", to: "/admin/media", icon: "i-lucide-image" },
+];
 
 async function logout() {
-  await $fetch('/api/auth/logout', { method: 'POST' })
-  await clear()
-  await navigateTo('/admin/login')
+  await $fetch("/api/auth/logout", { method: "POST" });
+  await clear();
+  await navigateTo("/admin/login");
 }
 </script>
 
