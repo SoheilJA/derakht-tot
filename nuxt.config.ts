@@ -1,7 +1,7 @@
 export default defineNuxtConfig({
   modules: ['@nuxt/eslint', '@nuxt/ui', 'nuxt-auth-utils'],
 
-  devtools: { enabled: false },
+  devtools: { enabled: true },
 
   css: ['~/assets/css/main.css'],
 
@@ -13,6 +13,10 @@ export default defineNuxtConfig({
   runtimeConfig: {
     passwordPepper: '',
     setupToken: ''
+  },
+
+  routeRules: {
+    '/admin/**': { ssr: false, headers: { 'X-Robots-Tag': 'noindex, nofollow' } }
   },
 
   compatibilityDate: '2026-06-30',

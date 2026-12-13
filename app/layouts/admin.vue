@@ -1,0 +1,45 @@
+<script setup lang="ts">
+const { user, clear } = useUserSession()
+
+const links = [
+  { label: 'داشبورد', to: '/admin', icon: 'i-lucide-layout-dashboard' },
+  { label: 'ادمین‌ها', to: '/admin/admins', icon: 'i-lucide-users' }
+]
+
+async function logout() {
+  await $fetch('/api/auth/logout', { method: 'POST' })
+  await clear()
+  await navigateTo('/admin/login')
+}
+</script>
+
+<template>
+  <div class="min-h-screen">
+    <header class="border-b border-default">
+      <UContainer class="flex flex-wrap items-center gap-2 py-3">
+        <UButton
+          v-for="link in links"
+          :key="link.to"
+          :to="link.to"
+          :label="link.label"
+          :icon="link.icon"
+          color="neutral"
+          variant="ghost"
+          exact
+          active-variant="soft"
+        />
+        <span class="ms-auto text-sm text-muted">{{ user?.name }}</span>
+        <UButton
+          label="خروج"
+          icon="i-lucide-log-out"
+          color="error"
+          variant="ghost"
+          @click="logout"
+        />
+      </UContainer>
+    </header>
+    <UContainer class="py-6">
+      <slot />
+    </UContainer>
+  </div>
+</template>

@@ -10,6 +10,8 @@ useHead({
 
 <template>
   <UApp :locale="fa_ir">
-    <NuxtPage />
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
   </UApp>
 </template>
