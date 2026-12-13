@@ -1,13 +1,18 @@
 export default defineNuxtConfig({
-  modules: ['@nuxt/eslint', '@nuxt/ui'],
+  modules: ['@nuxt/eslint', '@nuxt/ui', 'nuxt-auth-utils'],
 
-  devtools: { enabled: true },
+  devtools: { enabled: false },
 
   css: ['~/assets/css/main.css'],
 
   ui: {
     fonts: false,
     colorMode: false
+  },
+
+  runtimeConfig: {
+    passwordPepper: '',
+    setupToken: ''
   },
 
   compatibilityDate: '2026-06-30',

@@ -18,7 +18,9 @@
         "@nuxt/ui": "^4.13.1",
         "drizzle-orm": "^0.45.4",
         "nuxt": "^4.7.1",
-        "tailwindcss": "^4.3.5"
+        "nuxt-auth-utils": "^0.6.4",
+        "tailwindcss": "^4.3.5",
+        "zod": "^4.6.7"
     },
     "devDependencies": {
         "@cloudflare/workers-types": "^5.20261210.1",
