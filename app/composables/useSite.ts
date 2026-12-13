@@ -1,0 +1,1 @@
+export const useSite = () => useFetch('/api/site', { key: 'site' })
