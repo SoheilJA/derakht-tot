@@ -8,6 +8,7 @@ const links = [
   { label: "محتوا", to: "/admin/content", icon: "i-lucide-layers" },
   { label: "اخبار", to: "/admin/news", icon: "i-lucide-newspaper" },
   { label: "شجره‌نامه", to: "/admin/people", icon: "i-lucide-git-fork" },
+    { label: 'بزرگان', to: '/admin/elders', icon: 'i-lucide-award' },
 ];
 
 async function logout() {
