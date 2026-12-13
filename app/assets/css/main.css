@@ -27,3 +27,17 @@
   --color-sand-300: #e3d2ae;
   --color-gold-500: #d4a24c;
 }
+
+.reveal {
+  transition: opacity 0.7s ease, translate 0.7s ease;
+}
+.reveal-wait {
+  opacity: 0;
+  translate: 0 28px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal-wait {
+    opacity: 1;
+    translate: none;
+  }
+}
