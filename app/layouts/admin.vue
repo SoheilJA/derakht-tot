@@ -5,6 +5,7 @@ const links = [
   { label: "داشبورد", to: "/admin", icon: "i-lucide-layout-dashboard" },
   { label: "ادمین‌ها", to: "/admin/admins", icon: "i-lucide-users" },
   { label: "تصاویر", to: "/admin/media", icon: "i-lucide-image" },
+  { label: "محتوا", to: "/admin/content", icon: "i-lucide-layers" },
 ];
 
 async function logout() {
