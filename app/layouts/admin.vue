@@ -6,7 +6,8 @@ const links = [
   { label: "ادمین‌ها", to: "/admin/admins", icon: "i-lucide-users" },
   { label: "تصاویر", to: "/admin/media", icon: "i-lucide-image" },
   { label: "محتوا", to: "/admin/content", icon: "i-lucide-layers" },
-    { label: 'اخبار', to: '/admin/news', icon: 'i-lucide-newspaper' }
+  { label: "اخبار", to: "/admin/news", icon: "i-lucide-newspaper" },
+  { label: "شجره‌نامه", to: "/admin/people", icon: "i-lucide-git-fork" },
 ];
 
 async function logout() {
