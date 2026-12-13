@@ -1,4 +1,13 @@
 {
   "name": "derakht-toot-nuxt",
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "derakht-toot-db",
+      "database_id": "e41db689-1326-4c62-abbf-3be85660bc88",
+      "migrations_dir": "server/db/migrations",
+      "migrations_pattern": "server/db/migrations/**/*.sql"
+    }
+  ]
 }
