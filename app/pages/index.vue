@@ -15,6 +15,28 @@ useSeoMeta({
     site.value?.ogImage ? `${origin}/media/${site.value.ogImage}` : undefined,
 });
 
+useHead({
+  script: [
+    jsonLd({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          name: site.value?.siteName,
+          url: origin,
+          inLanguage: "fa-IR",
+        },
+        {
+          "@type": "Place",
+          name: site.value?.siteName,
+          description: site.value?.seoDescription,
+          address: site.value?.address,
+        },
+      ],
+    }),
+  ],
+});
+
 useReveal();
 </script>
 
