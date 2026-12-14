@@ -41,3 +41,11 @@
     translate: none;
   }
 }
+html.dark::-webkit-scrollbar-track,
+html.dark ::-webkit-scrollbar-track {
+  background: var(--ui-bg);
+}
+html.dark::-webkit-scrollbar-thumb,
+html.dark ::-webkit-scrollbar-thumb {
+  border-color: var(--ui-bg);
+}

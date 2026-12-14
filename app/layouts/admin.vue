@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { user, clear } = useUserSession();
+const dark = useAdminTheme();
 
 const links = [
   { label: "داشبورد", to: "/admin", icon: "i-lucide-layout-dashboard" },
@@ -36,6 +37,13 @@ async function logout() {
           active-variant="soft"
         />
         <span class="ms-auto text-sm text-muted">{{ user?.name }}</span>
+        <UButton
+          :icon="dark ? 'i-lucide-sun' : 'i-lucide-moon'"
+          :aria-label="dark ? 'تم روشن' : 'تم تاریک'"
+          color="neutral"
+          variant="ghost"
+          @click="dark = !dark"
+        />
         <UButton
           label="خروج"
           icon="i-lucide-log-out"

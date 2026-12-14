@@ -1,6 +1,7 @@
 <script setup lang="ts">
 definePageMeta({ layout: false })
 useSeoMeta({ title: 'ورود مدیر' })
+useAdminTheme()
 
 const state = reactive({ username: '', password: '' })
 const loading = ref(false)
