@@ -6,5 +6,7 @@
       <slot />
     </main>
     <SiteFooter />
+    <TrunkProgress />
+    <FallingLeaves />
   </div>
 </template>

@@ -94,7 +94,7 @@ const collage = [
           {{ stat.title }}
         </dt>
         <dd class="font-display text-3xl md:text-4xl text-mulberry-700">
-          {{ stat.value?.toLocaleString("fa-IR") }}
+          <StatNumber :value="stat.value ?? 0" />
           <span class="text-lg font-body">{{ stat.suffix }}</span>
         </dd>
       </div>
